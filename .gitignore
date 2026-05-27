@@ -1,0 +1,9 @@
+target/
+tools/
+lib/
+*.class
+*.log
+.DS_Store
+Thumbs.db
+smart-itsm/
+smartitsm/
